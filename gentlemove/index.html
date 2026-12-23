@@ -308,6 +308,39 @@ img{max-width:100%}
 </style>
 
 <body>
+  <!-- Menu atas standar Cantikna (sama dengan index.html) -->
+  <style>
+    .cnm-bar{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(197,143,135,.15);font-family:'Plus Jakarta Sans',sans-serif;box-sizing:border-box}
+    .cnm-bar *{box-sizing:border-box}
+    .cnm-inner{max-width:1280px;margin:0 auto;padding:0 24px;min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(min-width:640px){.cnm-inner{padding:0 32px}}
+    @media(min-width:1024px){.cnm-inner{padding:0 48px}}
+    .cnm-logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+    .cnm-logo-c{width:40px;height:40px;border-radius:9999px;background:linear-gradient(to top right,#C58F87,#D98A6C);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Playfair Display',serif;font-weight:700;font-size:20px;box-shadow:0 4px 6px -1px rgba(0,0,0,.1)}
+    .cnm-logo-text{display:flex;flex-direction:column}
+    .cnm-logo-name{font-family:'Playfair Display',serif;font-size:24px;letter-spacing:.025em;font-weight:700;color:#2C2624;line-height:1.2}
+    .cnm-logo-sub{font-size:10px;letter-spacing:.1em;color:#7A6F6B;text-transform:uppercase;margin-top:-4px;font-weight:500}
+    .cnm-nav{display:flex;align-items:center;gap:32px;font-weight:500;font-size:14px}
+    .cnm-nav a{color:#7A6F6B;text-decoration:none;transition:color .15s;white-space:nowrap}
+    .cnm-nav a:hover{color:#C58F87}
+    @media(max-width:767px){.cnm-inner{padding-top:12px;padding-bottom:12px}.cnm-nav{order:3;width:100%;gap:18px;overflow-x:auto;padding-bottom:4px}}
+  </style>
+  <div class="cnm-bar">
+    <div class="cnm-inner">
+      <a href="/" class="cnm-logo">
+        <span class="cnm-logo-c">C</span>
+        <span class="cnm-logo-text"><span class="cnm-logo-name">Cantikna</span><span class="cnm-logo-sub">Beauty and Smart</span></span>
+      </a>
+      <nav class="cnm-nav" aria-label="Menu utama Cantikna">
+        <a href="/">Beranda</a>
+        <a href="/#studio-ai">Studio AI</a>
+        <a href="/#video">Video</a>
+        <a href="/#tech-apps">Aplikasi</a>
+        <a href="/ebook/">Ebook</a>
+        <a href="/shop">Shop</a>
+      </nav>
+    </div>
+  </div>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQVR7NH8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div style="background:#FAF7F2;border-bottom:1px solid rgba(197,143,135,.25);padding:10px 16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;"><a href="/" style="color:#2C2624;text-decoration:none;font-weight:600;">&#8592; Cantikna.com</a><span style="color:#8a7a72;"> &nbsp;|&nbsp; Teman Digital Cantikna, gratis dipakai langsung di web</span></div>
