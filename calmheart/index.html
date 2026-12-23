@@ -368,5 +368,86 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+  <!-- Footer standar Cantikna (sama dengan index.html) -->
+  <style>
+    .cnf-footer{background:#1F1A18;color:#F6F2EB;padding:64px 0 48px;border-top:1px solid rgba(197,143,135,.2);font-family:'Plus Jakarta Sans',sans-serif;box-sizing:border-box}
+    .cnf-footer *{box-sizing:border-box}
+    .cnf-wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+    @media(min-width:640px){.cnf-wrap{padding:0 32px}}
+    @media(min-width:1024px){.cnf-wrap{padding:0 48px}}
+    .cnf-grid{display:grid;grid-template-columns:1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.1)}
+    @media(min-width:768px){.cnf-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(min-width:1024px){.cnf-grid{grid-template-columns:repeat(12,1fr)}.cnf-col-brand{grid-column:span 5}.cnf-col-jelajah{grid-column:span 3}.cnf-col-sahabat{grid-column:span 4}}
+    .cnf-brandrow{display:flex;align-items:center;gap:8px}
+    .cnf-logo{width:36px;height:36px;border-radius:9999px;background:linear-gradient(to top right,#C58F87,#D98A6C);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Playfair Display',serif;font-weight:700;font-size:18px}
+    .cnf-name{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;letter-spacing:.025em;color:#fff}
+    .cnf-bio{font-size:14px;color:rgba(246,242,235,.7);line-height:1.625;max-width:384px;margin:16px 0 0}
+    .cnf-social{display:flex;align-items:center;gap:12px;padding-top:8px;margin-top:16px}
+    .cnf-social a{width:36px;height:36px;border-radius:9999px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:#F6F2EB;transition:all .3s}
+    .cnf-social a:hover{background:#C58F87;color:#fff}
+    .cnf-social svg{width:16px;height:16px}
+    .cnf-h{font-size:14px;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:.05em;margin:0}
+    .cnf-ul{list-style:none;margin:12px 0 0;padding:0}
+    .cnf-ul li{margin-top:8px}
+    .cnf-ul li:first-child{margin-top:0}
+    .cnf-ul a{font-size:14px;color:rgba(246,242,235,.7);text-decoration:none;transition:color .15s}
+    .cnf-ul a:hover{color:#C58F87}
+    .cnf-sahabat-p{font-size:14px;color:rgba(246,242,235,.7);margin:12px 0 0;line-height:1.5}
+    .cnf-links{padding-top:4px;margin-top:12px}
+    .cnf-links a{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#C58F87;font-weight:500;text-decoration:none;line-height:1.5}
+    .cnf-links a:hover{text-decoration:underline}
+    .cnf-links a.cnf-ml{margin-left:16px}
+    .cnf-links svg{width:16px;height:16px;flex:none}
+    .cnf-bottom{padding-top:32px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-size:12px;color:rgba(246,242,235,.6);gap:16px}
+    @media(min-width:640px){.cnf-bottom{flex-direction:row}}
+    .cnf-bottom p{margin:0}
+    .cnf-legal{display:flex;align-items:center;gap:24px}
+    .cnf-legal a{color:inherit;text-decoration:none;transition:color .15s}
+    .cnf-legal a:hover{color:#C58F87}
+  </style>
+  <footer class="cnf-footer">
+    <div class="cnf-wrap">
+      <div class="cnf-grid">
+        <div class="cnf-col-brand">
+          <div class="cnf-brandrow">
+            <span class="cnf-logo">C</span>
+            <span class="cnf-name">Cantikna</span>
+          </div>
+          <p class="cnf-bio">Cantikna adalah ruang untuk wanita produktif yang ingin selalu cantik luar dalam: tampil percaya diri, makan lebih sehat, smart mengelola uang dan keluarga, dan merawat diri setiap hari.</p>
+          <div class="cnf-social">
+            <a href="https://www.instagram.com/cantiknaselalu/" target="_blank" rel="noopener" aria-label="Instagram Cantikna"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="https://www.youtube.com/@cantiknacom" target="_blank" rel="noopener" aria-label="YouTube Cantikna"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+            <a href="https://www.tiktok.com/@cantiknacom" target="_blank" rel="noopener" aria-label="TikTok Cantikna"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.5-4.7h-3.4v13.2a2.9 2.9 0 1 1-2-2.7V9a6.3 6.3 0 1 0 5.4 6.2V8.7a8 8 0 0 0 4.6 1.4V6.7h-1.1z"/></svg></a>
+            <a href="https://www.threads.com/@cantiknaselalu" target="_blank" rel="noopener" aria-label="Threads Cantikna"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg></a>
+          </div>
+        </div>
+        <div class="cnf-col-jelajah">
+          <h4 class="cnf-h">Jelajahi</h4>
+          <ul class="cnf-ul">
+            <li><a href="/#video">Video Cantikna</a></li>
+            <li><a href="https://www.youtube.com/@cantiknacom" target="_blank" rel="noopener">YouTube Cantikna</a></li>
+            <li><a href="/#tech-apps">Aplikasi &amp; Smart Living</a></li>
+          </ul>
+        </div>
+        <div class="cnf-col-sahabat">
+          <h4 class="cnf-h">Ruang Sahabat</h4>
+          <p class="cnf-sahabat-p">Punya pertanyaan atau cerita inspiratif yang ingin dibagikan? Kami selalu senang mendengarnya.</p>
+          <div class="cnf-links">
+            <a href="https://instagram.com/cantiknaselalu" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg><span>Instagram @cantiknaselalu</span></a>
+            <a href="https://www.youtube.com/@cantiknacom" target="_blank" rel="noopener" class="cnf-ml"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg><span>YouTube @cantiknacom</span></a>
+            <a href="https://www.tiktok.com/@cantiknacom" target="_blank" rel="noopener" class="cnf-ml"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.5-4.7h-3.4v13.2a2.9 2.9 0 1 1-2-2.7V9a6.3 6.3 0 1 0 5.4 6.2V8.7a8 8 0 0 0 4.6 1.4V6.7h-1.1z"/></svg><span>TikTok @cantiknacom</span></a>
+            <a href="https://www.threads.com/@cantiknaselalu" target="_blank" rel="noopener" class="cnf-ml"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg><span>Threads @cantiknaselalu</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="cnf-bottom">
+        <p>© 2026 Cantikna. Dirancang dengan penuh cinta untuk seluruh wanita hebat.</p>
+        <div class="cnf-legal">
+          <a href="/privacy/">Kebijakan Privasi</a>
+          <a href="#">Syarat &amp; Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
