@@ -235,7 +235,7 @@ src="https://www.facebook.com/tr?id=583814511987358&ev=PageView&noscript=1"
   </section>
 
   <!-- ======================== FILTER & KATALOG ======================== -->
-  <main class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-20">
+  <main id="katalog" class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-20 scroll-mt-24">
 
     <!-- Chip filter -->
     <div class="flex gap-2.5 overflow-x-auto pb-2 -mx-6 px-6 sm:mx-0 sm:px-0" id="filterChips" role="tablist" aria-label="Filter produk">
@@ -560,20 +560,55 @@ src="https://www.facebook.com/tr?id=583814511987358&ev=PageView&noscript=1"
       });
     });
 
-    // Filter produk
+    // Filter produk, bisa dibuka langsung dari link iklan,
+    // contoh: /shop/?filter=dapur (alias ?kategori=dapur dan #dapur juga diterima).
     const chips = document.querySelectorAll('#filterChips .chip-filter');
     const cards = document.querySelectorAll('#productGrid .product-card');
+    const validFilters = Array.from(chips).map(chip => chip.getAttribute('data-filter'));
+
+    function applyFilter(f) {
+      chips.forEach(chip => {
+        const isActive = chip.getAttribute('data-filter') === f;
+        chip.classList.toggle('active', isActive);
+        chip.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        if (isActive && chip.parentElement) {
+          chip.parentElement.scrollLeft = chip.offsetLeft - (chip.parentElement.clientWidth - chip.offsetWidth) / 2;
+        }
+      });
+      cards.forEach(card => {
+        const show = f === 'semua' || card.getAttribute('data-tags').split(' ').indexOf(f) !== -1;
+        card.classList.toggle('hidden-card', !show);
+      });
+    }
+
     chips.forEach(chip => {
       chip.addEventListener('click', () => {
-        chips.forEach(c => c.classList.remove('active'));
-        chip.classList.add('active');
         const f = chip.getAttribute('data-filter');
-        cards.forEach(card => {
-          const show = f === 'semua' || card.getAttribute('data-tags').split(' ').indexOf(f) !== -1;
-          card.classList.toggle('hidden-card', !show);
-        });
+        applyFilter(f);
+        const url = new URL(window.location.href);
+        url.searchParams.delete('kategori');
+        if (f === 'semua') {
+          url.searchParams.delete('filter');
+        } else {
+          url.searchParams.set('filter', f);
+        }
+        url.hash = 'katalog';
+        window.history.replaceState(null, '', url);
       });
     });
+
+    const initialParams = new URLSearchParams(window.location.search);
+    const initialFilter = (
+      initialParams.get('filter') ||
+      initialParams.get('kategori') ||
+      decodeURIComponent(window.location.hash.replace('#', ''))
+    ).toLowerCase();
+    if (validFilters.indexOf(initialFilter) !== -1 && initialFilter !== 'semua') {
+      applyFilter(initialFilter);
+      requestAnimationFrame(() => {
+        document.getElementById('katalog').scrollIntoView();
+      });
+    }
 
     // Catat klik affiliate untuk analitik
     document.querySelectorAll('.affiliate-link').forEach(link => {
