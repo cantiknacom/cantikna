@@ -51,9 +51,10 @@ details p{margin:10px 0 2px;color:#5c4f49}
 footer{text-align:center;color:#8a7a72;margin-top:44px}
 @media(max-width:820px){.hero,.grid,.preview-grid{grid-template-columns:1fr}.preview{max-width:460px;margin:auto;width:100%}h1{font-size:40px}h2{font-size:30px}.hero{padding-top:30px}.sticky .btn{padding:13px 20px}}
 
-.pay-box{margin-top:16px}.pay-title{font-weight:800;color:#8A4B32;margin:0 0 8px;font-size:13px}.pay-list{display:flex;flex-wrap:wrap;gap:6px}.final .pay-list{justify-content:center}
-.pay-logo{display:inline-flex;align-items:center;justify-content:center;gap:4px;height:34px;padding:4px 8px;background:#fff;border:1px solid #eadfd5;border-radius:8px;box-shadow:0 1px 5px rgba(44,38,36,.05);white-space:nowrap}
-.pay-img{display:block;height:20px;width:auto;max-width:76px;object-fit:contain}
+.pay{margin-top:18px}.pay-title{font-weight:800;color:#8A4B32;margin:0 0 10px;font-size:13px;letter-spacing:.01em}.pay-list{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:560px}.final .pay-list{margin:0 auto}
+.pay-logo{display:flex;align-items:center;justify-content:center;gap:4px;height:38px;padding:4px 6px;background:transparent;border:0;border-radius:0;box-shadow:none;white-space:nowrap;overflow:hidden}
+.pay-img{display:block;height:24px;width:auto;max-width:88px;object-fit:contain;mix-blend-mode:multiply}
+@media(max-width:520px){.pay-list{grid-template-columns:repeat(3,1fr)}.pay-logo{height:36px}.pay-img{max-width:78px}}
 .pay-logo .mc-text{font-weight:800;font-size:11px;color:#231f20}
 </style>
 </head>
@@ -165,13 +166,13 @@ footer{text-align:center;color:#8a7a72;margin-top:44px}
 </section>
 
 <section>
-  <h2 class="center">Yang Sering Ditanyakan</h2>
-  <details><summary>Ebook ini porsinya untuk berapa orang?</summary><p>Semua resep dan daftar belanja mingguannya dihitung untuk 4 orang. Kalau anggota keluarga di rumah lebih sedikit, takarannya tinggal dibagi, dan sisa bahannya tetap bisa dipakai untuk resep berikutnya.</p></details>
-  <details><summary>Setelah bayar, bagaimana cara menerima ebook-nya?</summary><p>Pembayaran dilakukan melalui Lynk.id. Setelah pembayaran selesai, file PDF bisa diunduh di area member Lynk.id, dan tautan unduhannya juga dikirim lewat pesan untuk pembeli.</p></details>
-  <details><summary>Apakah harga bahan di daerah saya sama dengan yang di buku?</summary><p>Tidak selalu sama, karena harga pasar di tiap daerah berbeda dan bisa berubah sewaktu-waktu. Jadikan angka di buku sebagai patokan, lalu sesuaikan dengan harga di warung atau pasar langganan.</p></details>
-  <details><summary>Apakah beras dan minyak sudah termasuk budget harian?</summary><p>Belum. Beras, minyak, kecap, dan bumbu kering termasuk stok bulanan yang dijelaskan terpisah di dalam buku. Sengaja dipisah agar hitungan budget harian tidak terlihat lebih murah dari kenyataan.</p></details>
-  <details><summary>Saya masih pemula di dapur, apakah bisa mengikuti?</summary><p>Bisa. Takarannya ditulis dengan satuan nyata, langkahnya tersusun bernomor, dan ada tanda kematangan di tiap tahap. Foto bahan di dalamnya juga membantu memastikan tidak ada yang terlewat sebelum mulai memasak.</p></details>
-  <details><summary>Format ebook-nya apa, dan apakah nyaman dibaca di HP?</summary><p>Formatnya PDF 34 halaman berukuran A5. Huruf dan fotonya dibuat besar, sehingga nyaman dibaca dari HP, baik saat belanja maupun sambil memasak.</p></details>
+  <h2 class="center">Sering Ditanyakan</h2>
+  <details><summary>Ebook ini untuk berapa orang?</summary><p>Semua resep dan daftar belanja mingguan dihitung untuk 4 orang. Untuk keluarga lebih kecil, takaran tinggal dibagi dan sisa bahan bisa dipakai resep berikutnya.</p></details>
+  <details><summary>Bagaimana cara menerima ebook setelah bayar?</summary><p>Pembayaran melalui Lynk.id. Setelah pembayaran selesai, PDF bisa diunduh dari area member Lynk.id dan tautan unduhan juga dikirim dalam pesan untuk pembeli.</p></details>
+  <details><summary>Apakah harga bahan di daerah saya sama?</summary><p>Tidak selalu sama. Harga pasar tiap daerah berbeda dan bisa berubah. Pakai angka di buku sebagai patokan, lalu sesuaikan dengan harga warung atau pasar langganan.</p></details>
+  <details><summary>Apakah beras dan minyak sudah termasuk budget harian?</summary><p>Belum. Beras, minyak, kecap, dan bumbu kering adalah stok bulanan yang dijelaskan terpisah di dalam buku, supaya budget harian tidak terlihat lebih murah dari kenyataan.</p></details>
+  <details><summary>Saya pemula, apakah bisa mengikuti?</summary><p>Bisa. Takaran ditulis dengan satuan nyata, langkahnya bernomor, dan ada tanda kematangan di tiap tahap. Foto bahan membantu memastikan tidak ada yang terlewat sebelum mulai.</p></details>
+  <details><summary>Formatnya apa, bisa dibaca di HP?</summary><p>PDF 34 halaman ukuran A5. Huruf dan foto dibuat besar, nyaman dibaca di HP saat belanja maupun memasak.</p></details>
 </section>
 
 <section class="final">
