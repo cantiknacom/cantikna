@@ -66,6 +66,14 @@ footer{text-align:center;color:#8a7a72;margin-top:44px}
 @media(max-width:520px){.pay-list{grid-template-columns:repeat(3,1fr);gap:7px}.pay-logo{height:36px}.pay-img{max-height:22px}}
 .pay-note{margin:6px 0 0;font-size:12px;color:#8a7a72;text-align:center}
 .pay-logo .mc-text{background:transparent;border:0;box-shadow:none;padding:0;font-weight:800;font-size:11px;color:#231f20}.pay-logo img[alt="Kartu kredit Mastercard"]{flex:0 0 auto;width:36px;height:auto;max-width:none;max-height:24px}
+
+.trust-cta{margin-top:14px;max-width:480px}
+.trust-cta .pay-ringkas{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.trust-cta .pay-ringkas span{background:#fff;border:1px solid #EAD9CC;color:#6B4A3A;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}
+.trust-cta p{margin:6px 0;font-size:13px;color:#8a7a72}
+.trust-cta a{color:#A85F44;font-weight:700}
+.sticky{transform:translateY(110%);transition:transform .35s ease}
+.sticky.tampil{transform:translateY(0)}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -107,6 +115,12 @@ src="https://www.facebook.com/tr?id=583814511987358&ev=PageView&noscript=1"
     <p class="price">Rp49.000</p>
     <p class="price-note">Sekali bayar. PDF langsung bisa diunduh setelah pembayaran di Lynk.id.</p>
     <a class="btn" href="https://lynk.id/cantikna/oe5xgxdezzdz">Dapatkan Ebooknya →</a>
+    <div class="trust-cta">
+      <p>🔒 Pembayaran aman via Lynk.id:</p>
+      <div class="pay-ringkas" aria-label="Contoh metode pembayaran"><span>QRIS</span><span>ShopeePay</span><span>OVO</span><span>DANA</span><span>Virtual Account</span><span>Alfamart</span></div>
+      <p>Sudah bisa diunduh sekarang setelah bayar, tautan PDF langsung dikirim ke emailmu.</p>
+      <p>Ada kendala? Hubungi kami di Instagram <a href="https://www.instagram.com/cantiknaselalu/" target="_blank" rel="noopener">@cantiknaselalu</a>.</p>
+    </div>
   </div>
   <figure class="cover">
     <img src="/assets/cover-resep-budget.jpg" alt="Cover ebook Resep Makanan Berdasarkan Budget, Ratna dan Nadia membawa masakan rumahan">
@@ -232,6 +246,16 @@ document.addEventListener('click', function (event) {
     fbq('track', 'InitiateCheckout', params);
   }
 });
+</script>
+<script>
+(function(){
+  var sticky=document.querySelector('.sticky');
+  var hero=document.querySelector('.hero');
+  if(!sticky||!hero||!('IntersectionObserver' in window)){ if(sticky) sticky.classList.add('tampil'); return; }
+  new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ sticky.classList.toggle('tampil', !e.isIntersecting); });
+  },{threshold:0}).observe(hero);
+})();
 </script>
 </body>
 </html>
