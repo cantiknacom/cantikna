@@ -1,6 +1,15 @@
 <!doctype html>
 <html lang="id">
 <head>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PQVR7NH8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Resep Makanan Berdasarkan Budget | Cantikna</title>
@@ -58,8 +67,27 @@ footer{text-align:center;color:#8a7a72;margin-top:44px}
 .pay-note{margin:6px 0 0;font-size:12px;color:#8a7a72;text-align:center}
 .pay-logo .mc-text{background:transparent;border:0;box-shadow:none;padding:0;font-weight:800;font-size:11px;color:#231f20}.pay-logo img[alt="Kartu kredit Mastercard"]{flex:0 0 auto;width:36px;height:auto;max-width:none;max-height:24px}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '583814511987358');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=583814511987358&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQVR7NH8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="wrap">
 <nav>
   <div><a class="logo" href="https://cantikna.com/">cantikna.com</a><div class="tag">RESEP RUMAHAN • HEMAT • NIKMAT</div></div>
@@ -191,5 +219,19 @@ footer{text-align:center;color:#8a7a72;margin-top:44px}
   <div><b>Rp49.000</b><small>30 resep • 3 budget harian</small></div>
   <a class="btn" href="https://lynk.id/cantikna/oe5xgxdezzdz">Dapatkan Ebooknya</a>
 </div>
+<script>
+document.addEventListener('click', function (event) {
+  var link = event.target.closest('a[href*="lynk.id"]');
+  if (!link) return;
+  var teks = (link.textContent || '').trim();
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({event: 'klik_beli', link_url: link.href, teks_tombol: teks, halaman: location.pathname});
+  if (typeof fbq === 'function') {
+    var params = {content_name: document.title, currency: 'IDR', value: 49000};
+    fbq('track', 'ViewContent', params);
+    fbq('track', 'InitiateCheckout', params);
+  }
+});
+</script>
 </body>
 </html>
